@@ -16,6 +16,7 @@ I'm a passionate **developer and cyber security enthusiast** based in Kenya, bui
 - [**PyP**](https://github.com/PyP-Inc/PyP) – An all in one platform for **Quantitative Finance**. [**Sign Up**](https://pyp.stanl.ink)
 - [**OpenX Flow**](https://github.com/OpenX-Inc/flow) - Open-source autonomous video generation pipeline. Self-hosted Google Flow alternative powered by Wan 2.2.
 > Actively working on OpenX Flow
+- [**OpenX Clay**](https://github.com/OpenX-Inc/clay) - Open-source 3D generation tool for game ready assets. [**See the Showcase**](https://openx-clay.stanl.ink/showcase)
 - [**LoL Factory**](https://the-lol-factory.vercel.app/auth.html) – A meme-sharing app with monetization for creators (A prototype for Memenova App)
 - [**Memenova App**](https://memenovaapp.com) - Instagram for memes. Test [**the app**](https://app.memenovaapp.com) here
 - [**Dorkly**](https://dorkly.stanl.ink) - PDF, PPT, XLS, Document finder App. [**Try It**](https://dorkly.stanl.ink)
