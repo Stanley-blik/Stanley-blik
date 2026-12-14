@@ -23,6 +23,9 @@ I'm a passionate **developer and cyber security enthusiast** based in Kenya, bui
 - **EduVault** - An educational Telegram bot with cool features  
 - **Flutter Termux Dev Setup** – Full dev environment on Android
 
+## 🤖 Featured Machine Learning & Artificial Intelligence Projects
+- [**Speedsentinel**](https://github.com/Stanley-blik/speed-governor-detection) - Detecting speed governor tampering in Kenyan boda bodas using GPS telemetry and anomaly detection (Isolation Forest · Z-Score · DBSCAN). [**See the notebooks**](https://github.com/Stanley-blik/speed-governor-detection/tree/main/notebooks)
+
 ## 👨‍💻 Featured Cyber Sec Tools
 - [**SimpleReconScanner**](https://github.com/Stanley-blik/SimpleReconScanner) - A beginner-friendly Python script for basic network reconnaissance and port scanning.<br>
 - [**Vulnerability Scanner**](https://github.com/Stanley-blik/VulnerabilityScanner.git) - A powerful tool to scan your projects before releasing, just to ensure your Application isn't Vulnerable<br>
