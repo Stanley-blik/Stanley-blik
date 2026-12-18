@@ -1,6 +1,6 @@
 # 👋 Hi there, I’m Stanley
 
-I'm a passionate **developer and cyber security enthusiast** based in Kenya, building innovative tools and platforms that push boundaries in tech and meme culture.
+I'm a passionate **developer and cyber security enthusiast** based in Kenya, building innovative tools and platforms that push boundaries in tech.
 
 ## 💻 What I Do
 - 🔐 Exploring the world of **Ethical Hacking** and **Cybersecurity** (Aspiring Cyber Security Engineer)
